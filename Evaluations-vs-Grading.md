@@ -1,5 +1,3 @@
-## How we do grading
-
 I'd like to make two central points below
 
 ### 1) The peer grading scores your work received does not influence your grade
