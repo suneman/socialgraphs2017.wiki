@@ -3,8 +3,8 @@ This page contains information about the assignments and final project.
 One important thing is (of course) when the various assignments are due. Below is an overview
 * Assignment 1
   - *Posted*: During lecture 4.
-  - *Due*: 
-  - *Peergrading due*: 
+  - *Due*: Tuesday October 3rd, 2017. 23:55.
+  - *Peergrading due*: Tuesday October 10th, 2017. 23:55.
 * Assignment 2
   - *Posted*: During lecture 8.
   - *Due*: 
@@ -20,7 +20,7 @@ One important thing is (of course) when the various assignments are due. Below i
 
 The lectures in this class run over 8 weeks. Each week, we will post a number of **exercises**. After a set of lectures, we will post an **assignment**. The assignment is a subset of the _exercises_. This means that, _if you solve the exercises each week, the assignments will be easy_. Since Assignments 1 and 2 will be written reports (IPython notebooks), summarizing the work contained in exercises preceding it. 
 
-* Assignment 1 is available [**here**](). (**_see details regarding Formalia below_**) 
+* Assignment 1 is available [**here**](https://github.com/suneman/socialgraphs2017/blob/master/assignments/Assignment1.ipynb). (**_see details regarding Formalia below_**) 
 * Assignment 2 is available [**here**](). (**_see details regarding Formalia below_**) 
 
 
