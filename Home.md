@@ -30,6 +30,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - ***Reading***: Natural Language Processing with Python, first edition (NLPP1e) Chapter 1, Sections 1.1, 1.2, 1.3. (It's [free online](http://www.nltk.org/book_1ed/)) ***and*** NLPP1e Chapter 2.1 - 2.4.
 
 * [Week 7: NLTK II, A mixed bag of useful tricks](http://nbviewer.ipython.org/github/suneman/socialgraphs2017/blob/master/lectures/Week7.ipynb). Now, let's get real and work with some language/text. I'm taking you through the dreaded chapter 3 of NLPP1e, talking about TF-IDF as a way to summarize what is important about a document, and we'll be getting into sentiment. 
- - ***Reading I***: NLPP Chapter 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.9, and 3.10. It's not important that you go in depth with everything here - the key think is that you know that Chapter 3 of this book exists, and that it's a great place to return to if you're ever in need of an explanation of regular expressions, unicode, etc.
- - ***Reading II***: Check out [the wikipedia page for TF-IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf).
- - ***Reading III***: [Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752) 
+  - ***Reading I***: NLPP Chapter 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.9, and 3.10. It's not important that you go in depth with everything here - the key think is that you know that Chapter 3 of this book exists, and that it's a great place to return to if you're ever in need of an explanation of regular expressions, unicode, etc.
+  - ***Reading II***: Check out [the wikipedia page for TF-IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf).
+  - ***Reading III***: [Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752) 
