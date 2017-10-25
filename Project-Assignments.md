@@ -10,7 +10,7 @@ Here are some example datasets that it might be fun to work with
    * [Simpson's Wiki](http://simpsons.wikia.com/wiki/Simpsons_Wiki) or one of the other Simpson's wikis.
    * [Bruce base](https://brucebase.wikispaces.com/)
    * Etc, etc.
-* IMDb (networks of movies connected by actors), reviews of movies, movie durations, etc.
+* IMDb (networks of movies connected by actors), reviews of movies, movie durations, etc. For movie-datasets, also check out https://grouplens.org/datasets/movielens/latest/
 * [Wikileaks](https://wikileaks.org/index.en.html)
 * [Twitter](https://twitter.com)
 * More examples can be found in [Jim Bagrow's list](http://bagrow.com/dsv/datasets.html)
