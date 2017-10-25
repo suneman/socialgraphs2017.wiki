@@ -33,3 +33,5 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - ***Reading I***: NLPP Chapter 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.9, and 3.10. It's not important that you go in depth with everything here - the key think is that you know that Chapter 3 of this book exists, and that it's a great place to return to if you're ever in need of an explanation of regular expressions, unicode, etc.
   - ***Reading II***: Check out [the wikipedia page for TF-IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf).
   - ***Reading III***: [Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752) 
+
+* [Week 8: NLTK III, Networks and text, all together](http://nbviewer.ipython.org/github/suneman/socialgraphs2017/blob/master/lectures/Week8.ipynb). This week is about putting network science and text analysis together to understand how humans navigate Wikipedia to find information. There is no reading, just data analysis! 
