@@ -83,7 +83,7 @@ The notebook should contain your analysis and code. Please structure it into the
 #### Some additional notes:
 Make sure that you use references when they're needed and follow academic standards.
 
-I imagine *Part 3: Tools, theory and analysis* as the central part of the assignment, where you basically go through the steps in the analysis. So the structure of this part would be something like
+I **envision *Part 3: Tools, theory and analysis* as the central part of the assignment**, where you basically go through the steps in the analysis. So the structure of this part would be something like
 
 * Explain the overall idea
 * Analysis step 1
