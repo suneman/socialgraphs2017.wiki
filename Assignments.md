@@ -7,21 +7,21 @@ One important thing is (of course) when the various assignments are due. Below i
   - *Peergrading due*: Tuesday October 10th, 2017. 23:55.
 * Assignment 2
   - *Posted*: During lecture 8.
-  - *Due*: 
-  - *Peergrading due*: 
+  - *Due*: November 7th, 2017. 23:55.
+  - *Peergrading due*: November 14th, 2017. 23:55.
 * Project Assignment A
-  - *Due*:
-  - *Peergrading due*: 
+  - *Due*: November 21st, 2017. 23:55
+  - *Peergrading due*: November 28th, 2017. 23:55
 * Project Assignment B
-  - *Due*: 
-  - *Peergrading due*: 
+  - *Due*: December 8th, 2017. 23:55
+  - *Peergrading due*: December 15th, 2017. 23:55
 
 # Assignment 1 & 2
 
 The lectures in this class run over 8 weeks. Each week, we will post a number of **exercises**. After a set of lectures, we will post an **assignment**. The assignment is a subset of the _exercises_. This means that, _if you solve the exercises each week, the assignments will be easy_. Since Assignments 1 and 2 will be written reports (IPython notebooks), summarizing the work contained in exercises preceding it. 
 
 * Assignment 1 is available [**here**](https://github.com/suneman/socialgraphs2017/blob/master/assignments/Assignment1.ipynb). (**_see details regarding Formalia below_**) 
-* Assignment 2 is available [**here**](). (**_see details regarding Formalia below_**) 
+* Assignment 2 is available [**here**](https://github.com/suneman/socialgraphs2017/blob/master/assignments/Assignmen2.ipynb). (**_see details regarding Formalia below_**) 
 
 
 
@@ -45,6 +45,7 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 * Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
 * Do not solve all exercises in a single code cell. Split your code according to the questions
 * The notebook is designed to contain your code, so _do_ include it. But do keep it short & neat (minimize long outputs, etc)
-* Format your plots properly. Axes must be labeled, make sure there's text explaining the figure, use `%matplotlib inline`, etc.
+* Format your plots properly. Axes must be labeled, use `%matplotlib inline`, etc. 
+* Make sure there is text explaining each figure. Use scientific papers as a gold standard for how to comment on figures. 
 * Make sure that you use references when they're needed and follow academic standards.
 * Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc) - if you make an observation, support it with data.
